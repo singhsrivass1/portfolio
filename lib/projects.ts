@@ -128,7 +128,7 @@ export const projects: Project[] = [
     lede: "Questions over long technical PDFs, answered with page citations.",
     short: "Questions over long technical PDFs, answered with page citations.",
     summary:
-      "Keyword and vector search combined by reciprocal rank fusion. Without an API key it still returns the best matching passage.",
+      "Keyword and vector search combined by reciprocal rank fusion. Without an API key it still returns the best matching passage. On 14 questions with known answers from the C++17 working draft, the passage holding the answer reached the top three results for 11, up from 4 before hybrid search and query expansion. That measures retrieval, not answer accuracy.",
     role: "Team project with Shreya and Rishu, shared contributions",
     year: "2026",
     status: "Code",

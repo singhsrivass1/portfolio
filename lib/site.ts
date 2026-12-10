@@ -18,12 +18,10 @@ export const site = {
     school: "BIT Mesra",
     years: "2024 to 2028",
     graduation: "June 2028",
-    cgpa: "8.51",
+    cgpa: "8.76",
   },
 
-  // TODO(stage 11): host the final résumé at /public/resume.pdf and point
-  // this at "/resume.pdf". Until then it is the link the current site uses.
-  resumeUrl: "https://drive.google.com/file/d/1AJTuIfbveXCT1B5Yvikv7A4HN0nAAXXh/view?usp=drivesdk",
+  resumeUrl: "https://drive.google.com/file/d/1JHaCOmgVYJjRM9zbIQxjnO6epCOA8gZA/view?usp=drive_link",
 
   profiles: [
     { label: "GitHub", href: "https://github.com/singhsrivass1" },
@@ -33,7 +31,7 @@ export const site = {
   ],
 
   record: [
-    { label: "B.Tech, AI and ML, BIT Mesra", value: ["2024 to 2028", "CGPA 8.51"] },
+    { label: "B.Tech, AI and ML, BIT Mesra", value: ["2024 to 2028", "CGPA 8.76"] },
     // Checked on codeforces.com/profile/singhsrivass, 6 November 2026.
     { label: "Codeforces", value: ["Max 1221, Pupil", "Now 1176, Newbie"] },
     { label: "Problems solved, LeetCode and Codeforces", value: ["500+"] },

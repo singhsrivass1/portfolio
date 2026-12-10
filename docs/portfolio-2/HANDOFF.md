@@ -172,8 +172,8 @@ Done:
 
 Still to do:
 
-- Host the final résumé at `public/resume.pdf` and set `site.resumeUrl` to
-  `/resume.pdf` (Srivass will provide the PDF).
+- Résumé: `site.resumeUrl` points to the SWE résumé on Google Drive (10 Dec 2026).
+  Its Drive sharing must be "Anyone with the link".
 - README rewrite.
 - QA: Lighthouse, axe, link check, screenshots against the boards. Then
   ask before deploying to production.
