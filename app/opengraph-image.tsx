@@ -100,6 +100,8 @@ export default async function Image() {
         </div>
       </div>
     ),
-    { ...size, fonts },
+    // An empty list would replace the built-in default font and fail the
+    // build, so pass fonts only when at least one download succeeded.
+    fonts.length > 0 ? { ...size, fonts } : size,
   );
 }
